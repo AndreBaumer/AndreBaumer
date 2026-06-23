@@ -1,16 +1,25 @@
-## Hi there 👋
+# Olá 👋 Sou o André Baumer
 
-<!--
-**AndreBaumer/AndreBaumer** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Desenvolvedor e fundador da **TempusTech**, agência de marketing digital em Joinville que une marketing, tecnologia e IA para gerar clientes para negócios locais.
 
-Here are some ideas to get you started:
+🌐 **TempusTech:** https://tempustech.com.br
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### No que trabalho
+
+- 🖥️ Criação de sites focados em conversão
+- 📈 Tráfego pago (Google Ads e Meta Ads)
+- 🔍 SEO e visibilidade para IAs
+- 🤖 Automação e IA no atendimento (WhatsApp)
+- ⚙️ Sistemas sob medida
+
+---
+
+### Contato
+
+- 🌐 https://tempustech.com.br
+- 💬 WhatsApp: [(47) 93382-3621](https://wa.me/5547933823621)
+- ✉️ automacao@tempustech.com.br
+- 📍 Joinville e todo o Brasil
+
